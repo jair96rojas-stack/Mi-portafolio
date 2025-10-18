@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jair Rojas Topógrafo</title>
+  <meta name="description" content="Portafolio profesional de Jair Rojas - Topografía y Geodesia. Proyectos, formación y contacto." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> <!-- placeholder favicon -->
+  <style>
+    /* ====== Reset ====== */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#0f172a;background:linear-gradient(180deg,#f8fafc 0%,#ffffff 100%)}
+    a{color:inherit;text-decoration:none}
+
+    /* ====== Container ====== */
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* ====== Header ====== */
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,#0ea5a4,#2563eb);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    nav{display:flex;gap:18px}
+    nav a{padding:8px 12px;border-radius:8px;font-weight:600;color:#0f172a;opacity:.85}
+    nav a:hover{background:#eef2ff}
+
+    /* ====== Hero ====== */
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:36px;align-items:center;padding:28px 0}
+    .hero-title{font-size:28px;font-weight:800;line-height:1.02;color:#0f172a}
+    .hero-sub{margin-top:10px;color:#334155}
+    .cta{margin-top:18px;display:flex;gap:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer}
+    .btn-primary{background:#2563eb;color:#fff}
+    .btn-outline{border:2px solid #2563eb;color:#2563eb;background:transparent}
+    .profile-card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06);text-align:center}
+    .profile-photo{width:120px;height:120px;border-radius:999px;object-fit:cover;margin:0 auto;display:block}
+    .role{margin-top:8px;color:#475569;font-weight:700}
+
+    /* ====== Grid Sections ====== */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .card{background:#fff;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .card h3{font-size:16px;margin-bottom:8px}
+    .small{color:#64748b;font-size:14px}
+
+    /* ====== Projects ====== */
+    .projects{margin-top:24px}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{display:flex;gap:12px;align-items:flex-start}
+    .project img{width:150px;height:100px;object-fit:cover;border-radius:8px}
+
+    /* ====== Gallery ====== */
+    .gallery{margin-top:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .gallery img{width:100%;height:130px;object-fit:cover;border-radius:8px}
+
+    /* ====== Contact ====== */
+    .contact{margin-top:28px;background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    form{display:grid;gap:12px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6edf3;font-size:14px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+    /* ====== Footer ====== */
+    footer{margin-top:28px;padding:18px 0;text-align:center;color:#64748b;font-size:14px}
+
+    /* ====== Responsive ====== */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .hero-sub{font-size:15px}
+      .profile-card{order:-1}
+      .grid-3{grid-template-columns:1fr}
+      .project-grid{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">JR</div>
+        <div>
+          <div style="font-weight:800">Jair Rojas</div>
+          <div style="font-size:13px;color:#64748b">Topógrafo • Topografía y Geodesia</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div>
+        <h1 class="hero-title">Hola — soy <span style="color:#2563eb">Jair Rojas</span>, topógrafo en formación</h1>
+        <p class="hero-sub">Estudiante / técnico en <strong>Topografía y Geodesia</strong>. Experiencia en levantamientos de campo, manejo de estación total y elaboración de planos. Me enfoco en precisión, buenas prácticas y aprendizaje continuo.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contacto">Contactarme</a>
+          <a class="btn btn-outline" href="#proyectos">Ver proyectos</a>
+        </div>
+
+        <!-- Quick stats -->
+        <div class="grid-3">
+          <div class="card">
+            <h3>Experiencia</h3>
+            <div class="small">Prácticas y trabajos de campo</div>
+          </div>
+          <div class="card">
+            <h3>Herramientas</h3>
+            <div class="small">Estación total, GNSS, AutoCAD</div>
+          </div>
+          <div class="card">
+            <h3>Ubicación</h3>
+            <div class="small">Lima, Perú</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="profile-card">
+        <!-- Replace the src with your photo -->
+        <img class="profile-photo" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop&crop=faces" alt="Foto de Jair">
+        <div style="font-weight:800;margin-top:10px">Jair Rojas</div>
+        <div class="role">Topógrafo | Estudiante de Topografía y Geodesia</div>
+        <div style="margin-top:12px;color:#475569">Disponibilidad para prácticas y proyectos en Lima Metropolitana.</div>
+      </aside>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="sobre" style="margin-top:18px">
+      <div class="card">
+        <h2>Sobre mí</h2>
+        <p class="small" style="margin-top:8px;line-height:1.6">Soy <strong>Jair Antonio Rojas Astohuayhua</strong>, estudiante de Topografía y Geodesia. Me apasiona medir y representar el terreno con precisión. Tengo experiencia en levantamientos topográficos básicos, manejo de equipo y elaboración de planos. Busco oportunidades para aplicar mis conocimientos y aprender de profesionales en el campo.</p>
+
+        <div style="display:flex;gap:16px;margin-top:14px;flex-wrap:wrap">
+          <div class="card" style="flex:1;min-width:220px">
+            <h3>Formación</h3>
+            <div class="small">Carrera: Topografía y Geodesia<br>Institución: [Tu institución]<br>Año: [Ej. 2024]</div>
+          </div>
+          <div class="card" style="flex:1;min-width:220px">
+            <h3>Habilidades</h3>
+            <div class="small">Estación Total • GNSS • Nivelación • AutoCAD • Procesamiento de datos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="projects">
+      <h2>Proyectos destacados</h2>
+      <p class="small">Aquí puedes listar tus trabajos prácticos, levantamientos o monografías.</p>
+      <div class="project-grid">
+        <div class="card project">
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=600&auto=format&fit=crop" alt="Proyecto 1">
+          <div>
+            <h3>Levantamiento topográfico - Proyecto A</h3>
+            <div class="small">Descripción breve: Levantamiento de parcela, dibujo de planos y cálculo de áreas.</div>
+          </div>
+        </div>
+
+        <div class="card project">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=600&auto=format&fit=crop" alt="Proyecto 2">
+          <div>
+            <h3>Monografía - Cordillera del Mismi</h3>
+            <div class="small">Resumen: Análisis geomorfológico y levantamientos asociados (curso de Geomorfología).</div>
+          </div>
+        </div>
+
+        <div class="card project">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=600&auto=format&fit=crop" alt="Proyecto 3">
+          <div>
+            <h3>Control topográfico de obra</h3>
+            <div class="small">Descripción: Control de cotas y replanteo en obra menor.</div>
+          </div>
+        </div>
+
+        <div class="card project">
+          <img src="https://images.unsplash.com/photo-1513628253939-010e64ac66cd?q=80&w=600&auto=format&fit=crop" alt="Proyecto 4">
+          <div>
+            <h3>Procesamiento GNSS</h3>
+            <div class="small">Descripción: Post-procesamiento de datos GNSS para puntos de control.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" style="margin-top:22px">
+      <h2>Galería</h2>
+      <p class="small">Fotos de campo, equipo y planos. Reemplaza las imágenes con tus propias fotos.</p>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=900&auto=format&fit=crop" alt="gal1">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=900&auto=format&fit=crop" alt="gal2">
+        <img src="https://images.unsplash.com/photo-1505238680356-667803448bb6?q=80&w=900&auto=format&fit=crop" alt="gal3">
+        <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=900&auto=format&fit=crop" alt="gal4">
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+      <h2>Contacto</h2>
+      <p class="small">¿Quieres contactarme para un proyecto o práctica? Completa el formulario o envíame un correo.</p>
+      <form onsubmit="return sendMail(event)">
+        <div class="row">
+          <input type="text" id="name" placeholder="Tu nombre" required>
+          <input type="email" id="email" placeholder="Tu correo" required>
+        </div>
+        <input type="text" id="subject" placeholder="Asunto" required>
+        <textarea id="message" rows="4" placeholder="Mensaje" required></textarea>
+        <div style="display:flex;gap:12px;align-items:center">
+          <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+          <a class="btn btn-outline" href="mailto:tu.email@ejemplo.com">Enviar por correo</a>
+        </div>
+      </form>
+      <div style="margin-top:12px;color:#64748b">También puedes encontrarme en: <strong>LinkedIn</strong> • <strong>Instagram</strong> (agrega tus enlaces)</div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Jair Rojas — Topógrafo · Lima, Perú</div>
+    </footer>
+  </div>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple mail function: opens default mail client with prefilled content.
+    function sendMail(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const subject = document.getElementById('subject').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const body = encodeURIComponent(`Nombre: ${name}%0AEmail: ${email}%0A%0A${message}`);
+      const mailto = `mailto:tu.email@ejemplo.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      window.location.href = mailto;
+      return false;
+    }
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+
+  <!--
+    INSTRUCCIONES RÁPIDAS:
+    1) Guarda este archivo como index.html y ábrelo en tu navegador.
+    2) Reemplaza las imágenes por tus fotos (cambia los src).
+    3) Actualiza la sección "Formación" y los proyectos con tus datos reales.
+    4) Cambia tu.email@ejemplo.com por tu correo real en el botón y en el mailto.
+    5) Si quieres publicar: sube este archivo a GitHub Pages o Netlify.
+  -->
+</body>
+</html>
